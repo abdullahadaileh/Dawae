@@ -75,15 +75,11 @@
       margin-bottom: 36px;
       position: relative;
     }
-    .auth-logo .icon-wrap {
-      width: 88px; height: 88px;
-      background: linear-gradient(135deg, var(--primary-light), var(--primary-dark));
-      border-radius: 28px;
-      display: flex; align-items: center; justify-content: center;
-      margin: 0 auto 16px;
-      box-shadow: 0 8px 32px rgba(26,107,74,0.30);
+    .auth-logo .logo-img {
+      width: 150px; height: auto;
+      display: block;
+      margin: 0 auto 8px;
     }
-    .auth-logo .icon-wrap svg { width: 52px; height: 52px; fill: white; }
     .auth-logo h1 {
       font-size: 2.2rem; font-weight: 900;
       color: var(--primary-dark);
@@ -192,7 +188,7 @@
     .app-header .brand {
       display: flex; align-items: center; gap: 10px;
     }
-    .app-header .brand svg { width: 28px; height: 28px; fill: rgba(255,255,255,0.9); }
+    .app-header .brand .brand-logo { width: 28px; height: 28px; object-fit: contain; }
     .app-header .brand span {
       font-size: 1.3rem; font-weight: 900; letter-spacing: -0.5px;
     }
@@ -485,18 +481,7 @@
 <!-- ═══ AUTH SCREEN ═══ -->
 <div id="authScreen" class="auth-screen">
   <div class="auth-logo">
-    <div class="icon-wrap">
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-        <rect x="12" y="8" width="40" height="48" rx="6" fill="rgba(255,255,255,0.25)"/>
-        <rect x="12" y="8" width="40" height="48" rx="6" fill="none" stroke="white" stroke-width="2.5"/>
-        <rect x="27" y="4" width="10" height="8" rx="3" fill="white"/>
-        <line x1="22" y1="26" x2="42" y2="26" stroke="white" stroke-width="3" stroke-linecap="round"/>
-        <line x1="32" y1="20" x2="32" y2="36" stroke="white" stroke-width="3" stroke-linecap="round"/>
-        <line x1="22" y1="40" x2="42" y2="40" stroke="white" stroke-width="2" stroke-linecap="round"/>
-        <line x1="22" y1="46" x2="35" y2="46" stroke="white" stroke-width="2" stroke-linecap="round"/>
-      </svg>
-    </div>
-    <h1>دوائي</h1>
+    <img src="dawae-logo.png" alt="دوائي" class="logo-img" />
     <p>نظام إدارة الأدوية المنزلية الذكي</p>
   </div>
 
@@ -555,13 +540,7 @@
   <!-- Header -->
   <header class="app-header">
     <div class="brand">
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-        <rect x="12" y="8" width="40" height="48" rx="6" fill="none" stroke="white" stroke-width="2.5"/>
-        <rect x="27" y="4" width="10" height="8" rx="3" fill="white"/>
-        <line x1="22" y1="26" x2="42" y2="26" stroke="white" stroke-width="3" stroke-linecap="round"/>
-        <line x1="32" y1="20" x2="32" y2="36" stroke="white" stroke-width="3" stroke-linecap="round"/>
-        <line x1="22" y1="40" x2="42" y2="40" stroke="white" stroke-width="2" stroke-linecap="round"/>
-      </svg>
+      <img src="dawae-icon.png" alt="دوائي" class="brand-logo" />
       <span>دوائي</span>
     </div>
     <div class="user-info">
